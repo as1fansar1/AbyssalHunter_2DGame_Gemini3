@@ -1,0 +1,5 @@
+{
+  "name": "Abyssal Hunter",
+  "description": "A retro-style submarine arcade shooter where you battle sharks and avoid sea turtles. Features AI-generated mission briefings and after-action reports.",
+  "requestFramePermissions": []
+}
